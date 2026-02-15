@@ -1,0 +1,16 @@
+[Unit]
+Description=A4F Stream Proxy for OpenCode
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=%h/.bun/bin/bun run %h/.config/opencode/a4f-proxy.ts
+Restart=always
+RestartSec=5
+StandardOutput=append:%h/.local/var/log/a4f-proxy.log
+StandardError=append:%h/.local/var/log/a4f-proxy.log
+Environment=HOME=%h
+EnvironmentFile=%h/.config/opencode/.env
+
+[Install]
+WantedBy=default.target
