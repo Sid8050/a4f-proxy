@@ -1,0 +1,26 @@
+# Runtime data
+a4f-stats.json
+a4f-routing.json
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+bun.lockb
+
+# Logs
+*.log
+logs/
